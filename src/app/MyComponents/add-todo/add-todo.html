@@ -1,0 +1,34 @@
+
+<div class="my-3">
+  <h3>Add a Todo</h3>
+
+  <form (ngSubmit)="onSubmit()">
+
+    <div class="mb-3">
+      <label>Todo Title</label>
+      <input
+        type="text"
+        class="form-control"
+        name="title"
+        [(ngModel)]="title"
+        placeholder="Enter title"
+        required>
+    </div>
+
+    <div class="mb-3">
+      <label>Description</label>
+      <input
+        type="text"
+        class="form-control"
+        name="desc"
+        [(ngModel)]="desc"
+        placeholder="Enter description"
+        required>
+    </div>
+
+    <button type="submit" class="btn btn-success">
+      Add Todo
+    </button>
+
+  </form>
+</div>
